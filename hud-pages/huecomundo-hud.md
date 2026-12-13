@@ -8,4 +8,4 @@ A Bleach / Ulquiorra Cifer themed HUD: Hueco Mundo by night, torn manga pieces i
 
 **HUD Settings** in the main menu: CENTERED or MINMODE layout, where the meters sit (in the middle, under the crosshair or over the ammo), 3D model or 2D class art, and one-click fixes (sound, HUD, invisible players, reconnect...).
 
-Uses fonts that come with Windows 10/11 (Bahnschrift, Segoe UI, Constantia).
+Uses Windows 10/11 fonts on Windows (Bahnschrift, Constantia) and brings its own open-licensed fonts on Linux.
