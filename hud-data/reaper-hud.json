@@ -27,7 +27,7 @@
     "dark"
   ],
   "repo": "https://github.com/Ingalther/ReaperHUD",
-  "hash": "fe6f20f29dc945482950f5c614820250607fe432",
+  "hash": "af7d0b94d0748f6ca79ddbf559e49014fa6a5af9",
   "prerelease": false,
   "social": {
     "steam_profile": "76561199115383735",
@@ -35,7 +35,8 @@
   },
   "traits": {
     "os": [
-      "windows"
+      "windows",
+      "linux"
     ],
     "gamemode": [
       "tournament",
