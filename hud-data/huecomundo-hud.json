@@ -14,6 +14,7 @@
     "huecomundo-hud-07-win-panel"
   ],
   "flags": [
+    "fonts",
     "menus",
     "scoreboards",
     "minmode",
@@ -26,7 +27,7 @@
     "dark"
   ],
   "repo": "https://github.com/Ingalther/HuecoMundoHUD",
-  "hash": "2a8eca37d006b6f48b478f5b72479cc2409f3805",
+  "hash": "49b8935844a52ae77a41bd05b1537a6bec6b552c",
   "prerelease": false,
   "social": {
     "steam_profile": "76561199115383735",
@@ -34,7 +35,8 @@
   },
   "traits": {
     "os": [
-      "windows"
+      "windows",
+      "linux"
     ],
     "gamemode": [
       "tournament",
