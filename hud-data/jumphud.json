@@ -5,18 +5,12 @@
 	"parent": "m0rehud",
 	"distinguishedFromParent": true,
 	"resources": [
-		"01-logobig",
-		"02-mainmenu",
-		"03-soldier1",
-		"04-demo1",
-		"05-spectator",
-		"06-pausemenu",
-		"07-loadout",
-		"08-mainhud",
-		"09-targetid",
-		"10-scoreboard",
-		"11-mvmbuymenu",
-		"12-compreadyup"
+		"01-sourcescheme",
+		"02-soldier",
+		"03-demo",
+		"04-speedomenu",
+		"05-crosshairmenu",
+		"06-pause"
 	],
 	"flags": [
 		"fonts",
@@ -38,7 +32,7 @@
 		"speed"
 	],
 	"repo": "https://github.com/itsmmarc/jumphud",
-	"hash": "3de0bcbc6e1f1f3f07902ec32718da533988208d",
+	"hash": "59ebb629f44ec055cf825b43c07b052aba034811",
 	"prerelease": false,
 	"social": {
 		"support": "https://ko-fi.com/itsmmarc",

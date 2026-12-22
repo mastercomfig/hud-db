@@ -4,7 +4,7 @@ A Team Fortress 2 HUD packed with features designed for use on Tempus jump serve
 
 ## Installation
 
-1. Download the [latest release](https://github.com/itsmmarc/jumphud/releases/tag/v2.5.1)
+1. Download the [latest release](https://github.com/itsmmarc/jumphud/releases/latest)
 
 2. Navigate to your Team Fortress 2 installation. The easiest way is to right click on the game in your Steam library and select `Manage > Browse local files`
 
@@ -14,11 +14,15 @@ A Team Fortress 2 HUD packed with features designed for use on Tempus jump serve
 
 5. In the end, the folder structure should look like `Steam/steamapps/common/Team Fortress 2/tf/custom/jumphud/resource/`
 
-6. To use input display, pipe timer, or mirror world, you must rebind your keys with the binds found at the top of the settings menu. Check out the [config guide](https://github.com/itsmmarc/jumphud/wiki/config_guide) to see how to update your config to use these.
+6. To use input display, pipe timer, or mirror world, you must rebind your keys with the binds found at the top of TF2's keyboard settings. Check out the [config guide](https://github.com/itsmmarc/jumphud/wiki/config_guide) to see how to update your config to use these.
 
 7. _**\[linux\]** install the fonts located in `resource/scheme/fonts/`_
 
 8. If you experience issues after updating the HUD from a previous version, reset your HUD config by deleting the `jumphud` folder from `tf/cfg/`
+
+## Tempus Map Loading Screen Images Add-On
+
+For loading screen images for every map on Tempus, download [this addon](https://github.com/itsmmarc/jumphud-tempus-map-images)
 
 ## Troubleshooting
 
@@ -42,21 +46,23 @@ _If you run into any other problems, please leave a message in the [Discord](htt
 
 - Bar speedos designed to assist in demoman airpogo
 
-- Spraypaint bind with various colours and sizes
+- In-game HUD Settings menu with a live preview of your changes
+
+- Spraypaint binds with various colours and sizes, and custom textures for Tempus weapon sprays
 
 - Custom textures for triggers and other tool textures
 
 - Color customization options for rockets, stickybombs, damage indicator, & many other hud elements
 
-- Many useful binds added to the settings menu such as ctap, toggle thirdperson, and hold to restart run
+- Many useful binds added to TF2's keyboard settings such as ctap, toggle thirdperson, and hold to restart run
 
-- Utility buttons added to the pause many for settings such as toggling speedos, showing map triggers, and managing save locations
+- A hotbar on the pause menu for toggling speedos, showing map triggers, managing save locations, and more
 
 ## Customization
 
 Swap the HUD into Casual Mode by clicking the logo on the main menu
 
-The HUD includes a thorough ingame customization menu with options for speedos, fonts, crosshairs, shaders, and more
+Click **HUD Settings** in the menu for options for speedos, fonts, crosshairs, shaders, sprays, and more.
 
 Modify the Tempus speedo colour & position in `cfg/#tempus_speedo_config.cfg`
 
@@ -66,9 +72,12 @@ Check out the [config guide](https://github.com/itsmmarc/jumphud/wiki/config_gui
 
 ## Known Issues/Limitations:
 
-Some customization options are not supported on Linux. There is a large cross covering these options when running the HUD on a Linux system.
+Custom tool textures (triggers, toolsblack, & toolswhite) do not work on maps that have packed textures. You can check if the current map packs these textures using `mat_texture_list 1`, finding the texture, and checking its path.  
+After leaving a map using packed textures you must click the `Apply Changes` button in HUD Settings to reapply custom tool textures.
 
-Mirror world does not flip the game's audio or damage numbers.
+Custom tool textures cause errors when packing textures for map in Hammer. You can fix this by temporarily removing jumphud from your custom folder.
+
+Mirror world does not flip the game's audio, damage indicators, or damage numbers.
 
 HUD speedos start to flicker more the longer a map has been running. This is due to limitations with VMT material proxy scripting.
 
